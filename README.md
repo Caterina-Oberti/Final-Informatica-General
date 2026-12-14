@@ -13,6 +13,6 @@ Por ultimo esta el juego del sitio web. Un juego de preguntas donde el usuario d
 
 Uso de la IA en el trabajo: Para este sitio web utilize chatGPT para desarrollar el juego. Con el prompt "Estoy creando un sitio web de cocina y necesito un juego sencillo. ¿Podrias crear un archivo javascript, html y css para dicho juego?" Una vez creado estos archivos fueron vistos por mí y editados para que entren bien en el sitio web.
 
-Link al PDF:
+Link al PDF: https://docs.google.com/document/d/1fIdRpJDYiKVzzEOh8h3rcAVNBD2YpfLHfW6dKWe58bU/edit?usp=sharing
 
 Link al sitio de apoyo visual: https://sudachirecipes.com/
